@@ -5,7 +5,7 @@ Personal agent plugin marketplace.
 ## Installation
 
 ```bash
-npx skills add sabertazimi/skills
+npx skills add sabertaz/skills
 ```
 
 ### Claude Code
@@ -13,7 +13,7 @@ npx skills add sabertazimi/skills
 Register the marketplace:
 
 ```bash
-claude plugin marketplace add sabertazimi/skills
+claude plugin marketplace add sabertaz/skills
 ```
 
 Install the plugin:
