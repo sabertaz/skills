@@ -2,7 +2,7 @@
   "name": "skills",
   "type": "module",
   "version": "1.0.0",
-  "packageManager": "pnpm@11.7.0",
+  "packageManager": "pnpm@11.29.1",
   "description": "Personal agent plugin marketplace",
   "author": "sabertaz <sabertazimi@gmail.com",
   "license": "MIT",
